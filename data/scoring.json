@@ -1,0 +1,10 @@
+{
+  "wrong": 0,
+  "bands": [
+    { "under": 2, "points": 10 },
+    { "under": 4, "points": 8 },
+    { "under": 6, "points": 6 },
+    { "under": 8, "points": 4 },
+    { "under": 9999, "points": 2 }
+  ]
+}
