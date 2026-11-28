@@ -12,7 +12,7 @@
   <main class="shell">
     <section id="home" class="screen">
       <h1>Kumon Rush</h1>
-      <p class="tag">10 questions. Fast &amp; correct wins.</p>
+      <p class="tag">10 questions. Fast and correct wins.</p>
       <button type="button" class="btn btn-play" id="start">New Game</button>
       <div class="board">
         <div class="board-head">
@@ -40,6 +40,13 @@
 
   <div id="pause" class="pause hidden" hidden>
     <div class="cats" id="cats"></div>
+    <p id="fix" class="fix hidden" hidden></p>
+    <button type="button" class="speak hidden" id="speak" hidden aria-label="Read again">
+      <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+        <path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/>
+      </svg>
+    </button>
+    <p id="explain" class="explain hidden" hidden></p>
     <p class="ready" id="ready">ready for next!</p>
     <p id="count" class="count">3</p>
     <button type="button" class="btn btn-now" id="now">NOW!</button>

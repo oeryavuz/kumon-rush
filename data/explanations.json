@@ -1,0 +1,1242 @@
+{
+  "1+1": {
+    "show": "Double 1: 1 + 1 = 2.",
+    "say": "Double 1: 1 plus 1 makes 2."
+  },
+  "2+1": {
+    "show": "2 + 1 is the next number: 3.",
+    "say": "2 plus 1 is the next number: 3."
+  },
+  "3+1": {
+    "show": "3 + 1 is the next number: 4.",
+    "say": "3 plus 1 is the next number: 4."
+  },
+  "4+1": {
+    "show": "4 + 1 is the next number: 5.",
+    "say": "4 plus 1 is the next number: 5."
+  },
+  "5+1": {
+    "show": "5 + 1 is the next number: 6.",
+    "say": "5 plus 1 is the next number: 6."
+  },
+  "6+1": {
+    "show": "6 + 1 is the next number: 7.",
+    "say": "6 plus 1 is the next number: 7."
+  },
+  "7+1": {
+    "show": "7 + 1 is the next number: 8.",
+    "say": "7 plus 1 is the next number: 8."
+  },
+  "8+1": {
+    "show": "8 + 1 is the next number: 9.",
+    "say": "8 plus 1 is the next number: 9."
+  },
+  "9+1": {
+    "show": "9 + 1 is the next number: 10.",
+    "say": "9 plus 1 is the next number: 10."
+  },
+  "10+1": {
+    "show": "10 + 1 is the next number: 11.",
+    "say": "10 plus 1 is the next number: 11."
+  },
+  "11+1": {
+    "show": "11 + 1 is the next number: 12.",
+    "say": "11 plus 1 is the next number: 12."
+  },
+  "12+1": {
+    "show": "12 + 1 is the next number: 13.",
+    "say": "12 plus 1 is the next number: 13."
+  },
+  "13+1": {
+    "show": "13 + 1 is the next number: 14.",
+    "say": "13 plus 1 is the next number: 14."
+  },
+  "14+1": {
+    "show": "14 + 1 is the next number: 15.",
+    "say": "14 plus 1 is the next number: 15."
+  },
+  "15+1": {
+    "show": "15 + 1 is the next number: 16.",
+    "say": "15 plus 1 is the next number: 16."
+  },
+  "16+1": {
+    "show": "16 + 1 is the next number: 17.",
+    "say": "16 plus 1 is the next number: 17."
+  },
+  "17+1": {
+    "show": "17 + 1 is the next number: 18.",
+    "say": "17 plus 1 is the next number: 18."
+  },
+  "18+1": {
+    "show": "18 + 1 is the next number: 19.",
+    "say": "18 plus 1 is the next number: 19."
+  },
+  "19+1": {
+    "show": "19 + 1 is the next number: 20.",
+    "say": "19 plus 1 is the next number: 20."
+  },
+  "2+2": {
+    "show": "Double 2: 2 + 2 = 4.",
+    "say": "Double 2: 2 plus 2 makes 4."
+  },
+  "3+2": {
+    "show": "Start at 3 and count 2 more: 4, 5.",
+    "say": "Start at 3 and count 2 more: 4, 5."
+  },
+  "4+2": {
+    "show": "Start at 4 and count 2 more: 5, 6.",
+    "say": "Start at 4 and count 2 more: 5, 6."
+  },
+  "5+2": {
+    "show": "Start at 5 and count 2 more: 6, 7.",
+    "say": "Start at 5 and count 2 more: 6, 7."
+  },
+  "6+2": {
+    "show": "Start at 6 and count 2 more: 7, 8.",
+    "say": "Start at 6 and count 2 more: 7, 8."
+  },
+  "7+2": {
+    "show": "Start at 7 and count 2 more: 8, 9.",
+    "say": "Start at 7 and count 2 more: 8, 9."
+  },
+  "8+2": {
+    "show": "Start at 8 and count 2 more: 9, 10.",
+    "say": "Start at 8 and count 2 more: 9, 10."
+  },
+  "9+2": {
+    "show": "10 + 2 = 12, but 9 is 1 less than 10, so 12 - 1 = 11.",
+    "say": "10 plus 2 makes 12, but 9 is 1 less than 10, so 12 minus 1 makes 11."
+  },
+  "10+2": {
+    "show": "Start with 10 and add 2: 12.",
+    "say": "Start with 10 and add 2: 12."
+  },
+  "11+2": {
+    "show": "Start at 11 and count 2 more to reach 13.",
+    "say": "Start at 11 and count 2 more to reach 13."
+  },
+  "12+2": {
+    "show": "Start at 12 and count 2 more to reach 14.",
+    "say": "Start at 12 and count 2 more to reach 14."
+  },
+  "13+2": {
+    "show": "Start at 13 and count 2 more to reach 15.",
+    "say": "Start at 13 and count 2 more to reach 15."
+  },
+  "14+2": {
+    "show": "Start at 14 and count 2 more to reach 16.",
+    "say": "Start at 14 and count 2 more to reach 16."
+  },
+  "15+2": {
+    "show": "Start at 15 and count 2 more to reach 17.",
+    "say": "Start at 15 and count 2 more to reach 17."
+  },
+  "16+2": {
+    "show": "Start at 16 and count 2 more to reach 18.",
+    "say": "Start at 16 and count 2 more to reach 18."
+  },
+  "17+2": {
+    "show": "Start at 17 and count 2 more to reach 19.",
+    "say": "Start at 17 and count 2 more to reach 19."
+  },
+  "18+2": {
+    "show": "Start at 18 and count 2 more to reach 20.",
+    "say": "Start at 18 and count 2 more to reach 20."
+  },
+  "3+3": {
+    "show": "Double 3: 3 + 3 = 6.",
+    "say": "Double 3: 3 plus 3 makes 6."
+  },
+  "4+3": {
+    "show": "Start at 4 and count 3 more to reach 7.",
+    "say": "Start at 4 and count 3 more to reach 7."
+  },
+  "5+3": {
+    "show": "Start at 5 and count 3 more to reach 8.",
+    "say": "Start at 5 and count 3 more to reach 8."
+  },
+  "6+3": {
+    "show": "Start at 6 and count 3 more to reach 9.",
+    "say": "Start at 6 and count 3 more to reach 9."
+  },
+  "7+3": {
+    "show": "Start at 7 and count 3 more to reach 10.",
+    "say": "Start at 7 and count 3 more to reach 10."
+  },
+  "8+3": {
+    "show": "10 + 3 = 13, but 8 is 2 less than 10, so 13 - 2 = 11.",
+    "say": "10 plus 3 makes 13, but 8 is 2 less than 10, so 13 minus 2 makes 11."
+  },
+  "9+3": {
+    "show": "10 + 3 = 13, but 9 is 1 less than 10, so 13 - 1 = 12.",
+    "say": "10 plus 3 makes 13, but 9 is 1 less than 10, so 13 minus 1 makes 12."
+  },
+  "10+3": {
+    "show": "Start with 10 and add 3: 13.",
+    "say": "Start with 10 and add 3: 13."
+  },
+  "11+3": {
+    "show": "Start at 11 and count 3 more to reach 14.",
+    "say": "Start at 11 and count 3 more to reach 14."
+  },
+  "12+3": {
+    "show": "Start at 12 and count 3 more to reach 15.",
+    "say": "Start at 12 and count 3 more to reach 15."
+  },
+  "13+3": {
+    "show": "Start at 13 and count 3 more to reach 16.",
+    "say": "Start at 13 and count 3 more to reach 16."
+  },
+  "14+3": {
+    "show": "Start at 14 and count 3 more to reach 17.",
+    "say": "Start at 14 and count 3 more to reach 17."
+  },
+  "15+3": {
+    "show": "Start at 15 and count 3 more to reach 18.",
+    "say": "Start at 15 and count 3 more to reach 18."
+  },
+  "16+3": {
+    "show": "Start at 16 and count 3 more to reach 19.",
+    "say": "Start at 16 and count 3 more to reach 19."
+  },
+  "17+3": {
+    "show": "Start at 17 and count 3 more to reach 20.",
+    "say": "Start at 17 and count 3 more to reach 20."
+  },
+  "4+4": {
+    "show": "Double 4: 4 + 4 = 8.",
+    "say": "Double 4: 4 plus 4 makes 8."
+  },
+  "5+4": {
+    "show": "Start at 5 and count 4 more to reach 9.",
+    "say": "Start at 5 and count 4 more to reach 9."
+  },
+  "6+4": {
+    "show": "Start at 6 and count 4 more to reach 10.",
+    "say": "Start at 6 and count 4 more to reach 10."
+  },
+  "7+4": {
+    "show": "7 needs 3 to make 10. Split 4 into 3 and 1: 10 + 1 = 11.",
+    "say": "7 needs 3 to make 10. Split 4 into 3 and 1: 10 plus 1 makes 11."
+  },
+  "8+4": {
+    "show": "10 + 4 = 14, but 8 is 2 less than 10, so 14 - 2 = 12.",
+    "say": "10 plus 4 makes 14, but 8 is 2 less than 10, so 14 minus 2 makes 12."
+  },
+  "9+4": {
+    "show": "10 + 4 = 14, but 9 is 1 less than 10, so 14 - 1 = 13.",
+    "say": "10 plus 4 makes 14, but 9 is 1 less than 10, so 14 minus 1 makes 13."
+  },
+  "10+4": {
+    "show": "Start with 10 and add 4: 14.",
+    "say": "Start with 10 and add 4: 14."
+  },
+  "11+4": {
+    "show": "First add the ones: 1 + 4 = 5. Then add 10 to get 15.",
+    "say": "First add the ones: 1 plus 4 makes 5. Then add 10 to get 15."
+  },
+  "12+4": {
+    "show": "First add the ones: 2 + 4 = 6. Then add 10 to get 16.",
+    "say": "First add the ones: 2 plus 4 makes 6. Then add 10 to get 16."
+  },
+  "13+4": {
+    "show": "First add the ones: 3 + 4 = 7. Then add 10 to get 17.",
+    "say": "First add the ones: 3 plus 4 makes 7. Then add 10 to get 17."
+  },
+  "14+4": {
+    "show": "First add the ones: 4 + 4 = 8. Then add 10 to get 18.",
+    "say": "First add the ones: 4 plus 4 makes 8. Then add 10 to get 18."
+  },
+  "15+4": {
+    "show": "First add the ones: 5 + 4 = 9. Then add 10 to get 19.",
+    "say": "First add the ones: 5 plus 4 makes 9. Then add 10 to get 19."
+  },
+  "16+4": {
+    "show": "First add the ones: 6 + 4 = 10. Then add 10 to get 20.",
+    "say": "First add the ones: 6 plus 4 makes 10. Then add 10 to get 20."
+  },
+  "5+5": {
+    "show": "Double 5: 5 + 5 = 10.",
+    "say": "Double 5: 5 plus 5 makes 10."
+  },
+  "6+5": {
+    "show": "6 needs 4 to make 10. Split 5 into 4 and 1: 10 + 1 = 11.",
+    "say": "6 needs 4 to make 10. Split 5 into 4 and 1: 10 plus 1 makes 11."
+  },
+  "7+5": {
+    "show": "7 needs 3 to make 10. Split 5 into 3 and 2: 10 + 2 = 12.",
+    "say": "7 needs 3 to make 10. Split 5 into 3 and 2: 10 plus 2 makes 12."
+  },
+  "8+5": {
+    "show": "10 + 5 = 15, but 8 is 2 less than 10, so 15 - 2 = 13.",
+    "say": "10 plus 5 makes 15, but 8 is 2 less than 10, so 15 minus 2 makes 13."
+  },
+  "9+5": {
+    "show": "10 + 5 = 15, but 9 is 1 less than 10, so 15 - 1 = 14.",
+    "say": "10 plus 5 makes 15, but 9 is 1 less than 10, so 15 minus 1 makes 14."
+  },
+  "10+5": {
+    "show": "Start with 10 and add 5: 15.",
+    "say": "Start with 10 and add 5: 15."
+  },
+  "11+5": {
+    "show": "First add the ones: 1 + 5 = 6. Then add 10 to get 16.",
+    "say": "First add the ones: 1 plus 5 makes 6. Then add 10 to get 16."
+  },
+  "12+5": {
+    "show": "First add the ones: 2 + 5 = 7. Then add 10 to get 17.",
+    "say": "First add the ones: 2 plus 5 makes 7. Then add 10 to get 17."
+  },
+  "13+5": {
+    "show": "First add the ones: 3 + 5 = 8. Then add 10 to get 18.",
+    "say": "First add the ones: 3 plus 5 makes 8. Then add 10 to get 18."
+  },
+  "14+5": {
+    "show": "First add the ones: 4 + 5 = 9. Then add 10 to get 19.",
+    "say": "First add the ones: 4 plus 5 makes 9. Then add 10 to get 19."
+  },
+  "15+5": {
+    "show": "First add the ones: 5 + 5 = 10. Then add 10 to get 20.",
+    "say": "First add the ones: 5 plus 5 makes 10. Then add 10 to get 20."
+  },
+  "6+6": {
+    "show": "Double 6: 6 + 6 = 12.",
+    "say": "Double 6: 6 plus 6 makes 12."
+  },
+  "7+6": {
+    "show": "7 needs 3 to make 10. Split 6 into 3 and 3: 10 + 3 = 13.",
+    "say": "7 needs 3 to make 10. Split 6 into 3 and 3: 10 plus 3 makes 13."
+  },
+  "8+6": {
+    "show": "10 + 6 = 16, but 8 is 2 less than 10, so 16 - 2 = 14.",
+    "say": "10 plus 6 makes 16, but 8 is 2 less than 10, so 16 minus 2 makes 14."
+  },
+  "9+6": {
+    "show": "10 + 6 = 16, but 9 is 1 less than 10, so 16 - 1 = 15.",
+    "say": "10 plus 6 makes 16, but 9 is 1 less than 10, so 16 minus 1 makes 15."
+  },
+  "10+6": {
+    "show": "Start with 10 and add 6: 16.",
+    "say": "Start with 10 and add 6: 16."
+  },
+  "11+6": {
+    "show": "First add the ones: 1 + 6 = 7. Then add 10 to get 17.",
+    "say": "First add the ones: 1 plus 6 makes 7. Then add 10 to get 17."
+  },
+  "12+6": {
+    "show": "First add the ones: 2 + 6 = 8. Then add 10 to get 18.",
+    "say": "First add the ones: 2 plus 6 makes 8. Then add 10 to get 18."
+  },
+  "13+6": {
+    "show": "First add the ones: 3 + 6 = 9. Then add 10 to get 19.",
+    "say": "First add the ones: 3 plus 6 makes 9. Then add 10 to get 19."
+  },
+  "14+6": {
+    "show": "First add the ones: 4 + 6 = 10. Then add 10 to get 20.",
+    "say": "First add the ones: 4 plus 6 makes 10. Then add 10 to get 20."
+  },
+  "7+7": {
+    "show": "Double 7: 7 + 7 = 14.",
+    "say": "Double 7: 7 plus 7 makes 14."
+  },
+  "8+7": {
+    "show": "10 + 7 = 17, but 8 is 2 less than 10, so 17 - 2 = 15.",
+    "say": "10 plus 7 makes 17, but 8 is 2 less than 10, so 17 minus 2 makes 15."
+  },
+  "9+7": {
+    "show": "10 + 7 = 17, but 9 is 1 less than 10, so 17 - 1 = 16.",
+    "say": "10 plus 7 makes 17, but 9 is 1 less than 10, so 17 minus 1 makes 16."
+  },
+  "10+7": {
+    "show": "Start with 10 and add 7: 17.",
+    "say": "Start with 10 and add 7: 17."
+  },
+  "11+7": {
+    "show": "First add the ones: 1 + 7 = 8. Then add 10 to get 18.",
+    "say": "First add the ones: 1 plus 7 makes 8. Then add 10 to get 18."
+  },
+  "12+7": {
+    "show": "First add the ones: 2 + 7 = 9. Then add 10 to get 19.",
+    "say": "First add the ones: 2 plus 7 makes 9. Then add 10 to get 19."
+  },
+  "13+7": {
+    "show": "First add the ones: 3 + 7 = 10. Then add 10 to get 20.",
+    "say": "First add the ones: 3 plus 7 makes 10. Then add 10 to get 20."
+  },
+  "8+8": {
+    "show": "Double 8: 8 + 8 = 16.",
+    "say": "Double 8: 8 plus 8 makes 16."
+  },
+  "9+8": {
+    "show": "10 + 8 = 18, but 9 is 1 less than 10, so 18 - 1 = 17.",
+    "say": "10 plus 8 makes 18, but 9 is 1 less than 10, so 18 minus 1 makes 17."
+  },
+  "10+8": {
+    "show": "Start with 10 and add 8: 18.",
+    "say": "Start with 10 and add 8: 18."
+  },
+  "11+8": {
+    "show": "First add the ones: 1 + 8 = 9. Then add 10 to get 19.",
+    "say": "First add the ones: 1 plus 8 makes 9. Then add 10 to get 19."
+  },
+  "12+8": {
+    "show": "First add the ones: 2 + 8 = 10. Then add 10 to get 20.",
+    "say": "First add the ones: 2 plus 8 makes 10. Then add 10 to get 20."
+  },
+  "9+9": {
+    "show": "Double 9: 9 + 9 = 18.",
+    "say": "Double 9: 9 plus 9 makes 18."
+  },
+  "10+9": {
+    "show": "Start with 10 and add 9: 19.",
+    "say": "Start with 10 and add 9: 19."
+  },
+  "11+9": {
+    "show": "First add the ones: 1 + 9 = 10. Then add 10 to get 20.",
+    "say": "First add the ones: 1 plus 9 makes 10. Then add 10 to get 20."
+  },
+  "10+10": {
+    "show": "Double 10: 10 + 10 = 20.",
+    "say": "Double 10: 10 plus 10 makes 20."
+  },
+  "1-1": {
+    "show": "Take away all 1; nothing is left.",
+    "say": "Take away all 1; nothing is left."
+  },
+  "2-1": {
+    "show": "Go back 1 from 2 to 1.",
+    "say": "Go back 1 from 2 to 1."
+  },
+  "2-2": {
+    "show": "Take away all 2; nothing is left.",
+    "say": "Take away all 2; nothing is left."
+  },
+  "3-1": {
+    "show": "Go back 1 from 3 to 2.",
+    "say": "Go back 1 from 3 to 2."
+  },
+  "3-2": {
+    "show": "Go back 2 from 3: 2, then 1.",
+    "say": "Go back 2 from 3: 2, then 1."
+  },
+  "3-3": {
+    "show": "Take away all 3; nothing is left.",
+    "say": "Take away all 3; nothing is left."
+  },
+  "4-1": {
+    "show": "Go back 1 from 4 to 3.",
+    "say": "Go back 1 from 4 to 3."
+  },
+  "4-2": {
+    "show": "Go back 2 from 4: 3, then 2.",
+    "say": "Go back 2 from 4: 3, then 2."
+  },
+  "4-3": {
+    "show": "3 is 1 less than 4, so 1 is left.",
+    "say": "3 is 1 less than 4, so 1 is left."
+  },
+  "4-4": {
+    "show": "Take away all 4; nothing is left.",
+    "say": "Take away all 4; nothing is left."
+  },
+  "5-1": {
+    "show": "Go back 1 from 5 to 4.",
+    "say": "Go back 1 from 5 to 4."
+  },
+  "5-2": {
+    "show": "Go back 2 from 5: 4, then 3.",
+    "say": "Go back 2 from 5: 4, then 3."
+  },
+  "5-3": {
+    "show": "3 + 2 = 5, so 2 is left.",
+    "say": "3 plus 2 makes 5, so 2 is left."
+  },
+  "5-4": {
+    "show": "4 is 1 less than 5, so 1 is left.",
+    "say": "4 is 1 less than 5, so 1 is left."
+  },
+  "5-5": {
+    "show": "Take away all 5; nothing is left.",
+    "say": "Take away all 5; nothing is left."
+  },
+  "6-1": {
+    "show": "Go back 1 from 6 to 5.",
+    "say": "Go back 1 from 6 to 5."
+  },
+  "6-2": {
+    "show": "Go back 2 from 6: 5, then 4.",
+    "say": "Go back 2 from 6: 5, then 4."
+  },
+  "6-3": {
+    "show": "Start at 6 and count back 3 to reach 3.",
+    "say": "Start at 6 and count back 3 to reach 3."
+  },
+  "6-4": {
+    "show": "4 + 2 = 6, so 2 is left.",
+    "say": "4 plus 2 makes 6, so 2 is left."
+  },
+  "6-5": {
+    "show": "5 is 1 less than 6, so 1 is left.",
+    "say": "5 is 1 less than 6, so 1 is left."
+  },
+  "6-6": {
+    "show": "Take away all 6; nothing is left.",
+    "say": "Take away all 6; nothing is left."
+  },
+  "7-1": {
+    "show": "Go back 1 from 7 to 6.",
+    "say": "Go back 1 from 7 to 6."
+  },
+  "7-2": {
+    "show": "Go back 2 from 7: 6, then 5.",
+    "say": "Go back 2 from 7: 6, then 5."
+  },
+  "7-3": {
+    "show": "Start at 7 and count back 3 to reach 4.",
+    "say": "Start at 7 and count back 3 to reach 4."
+  },
+  "7-4": {
+    "show": "Start at 7 and count back 4 to reach 3.",
+    "say": "Start at 7 and count back 4 to reach 3."
+  },
+  "7-5": {
+    "show": "5 + 2 = 7, so 2 is left.",
+    "say": "5 plus 2 makes 7, so 2 is left."
+  },
+  "7-6": {
+    "show": "6 is 1 less than 7, so 1 is left.",
+    "say": "6 is 1 less than 7, so 1 is left."
+  },
+  "7-7": {
+    "show": "Take away all 7; nothing is left.",
+    "say": "Take away all 7; nothing is left."
+  },
+  "8-1": {
+    "show": "Go back 1 from 8 to 7.",
+    "say": "Go back 1 from 8 to 7."
+  },
+  "8-2": {
+    "show": "Go back 2 from 8: 7, then 6.",
+    "say": "Go back 2 from 8: 7, then 6."
+  },
+  "8-3": {
+    "show": "Start at 8 and count back 3 to reach 5.",
+    "say": "Start at 8 and count back 3 to reach 5."
+  },
+  "8-4": {
+    "show": "Start at 8 and count back 4 to reach 4.",
+    "say": "Start at 8 and count back 4 to reach 4."
+  },
+  "8-5": {
+    "show": "Start at 8 and count back 5 to reach 3.",
+    "say": "Start at 8 and count back 5 to reach 3."
+  },
+  "8-6": {
+    "show": "6 + 2 = 8, so 2 is left.",
+    "say": "6 plus 2 makes 8, so 2 is left."
+  },
+  "8-7": {
+    "show": "7 is 1 less than 8, so 1 is left.",
+    "say": "7 is 1 less than 8, so 1 is left."
+  },
+  "8-8": {
+    "show": "Take away all 8; nothing is left.",
+    "say": "Take away all 8; nothing is left."
+  },
+  "9-1": {
+    "show": "Go back 1 from 9 to 8.",
+    "say": "Go back 1 from 9 to 8."
+  },
+  "9-2": {
+    "show": "Go back 2 from 9: 8, then 7.",
+    "say": "Go back 2 from 9: 8, then 7."
+  },
+  "9-3": {
+    "show": "Start at 9 and count back 3 to reach 6.",
+    "say": "Start at 9 and count back 3 to reach 6."
+  },
+  "9-4": {
+    "show": "Start at 9 and count back 4 to reach 5.",
+    "say": "Start at 9 and count back 4 to reach 5."
+  },
+  "9-5": {
+    "show": "Start at 9 and count back 5 to reach 4.",
+    "say": "Start at 9 and count back 5 to reach 4."
+  },
+  "9-6": {
+    "show": "Start at 9 and count back 6 to reach 3.",
+    "say": "Start at 9 and count back 6 to reach 3."
+  },
+  "9-7": {
+    "show": "7 + 2 = 9, so 2 is left.",
+    "say": "7 plus 2 makes 9, so 2 is left."
+  },
+  "9-8": {
+    "show": "8 is 1 less than 9, so 1 is left.",
+    "say": "8 is 1 less than 9, so 1 is left."
+  },
+  "9-9": {
+    "show": "Take away all 9; nothing is left.",
+    "say": "Take away all 9; nothing is left."
+  },
+  "10-1": {
+    "show": "Go back 1 from 10 to 9.",
+    "say": "Go back 1 from 10 to 9."
+  },
+  "10-2": {
+    "show": "Think of the numbers that make 10: 2 + 8 = 10, so 10 - 2 = 8.",
+    "say": "Think of the numbers that make 10: 2 plus 8 makes 10, so 10 minus 2 makes 8."
+  },
+  "10-3": {
+    "show": "Think of the numbers that make 10: 3 + 7 = 10, so 10 - 3 = 7.",
+    "say": "Think of the numbers that make 10: 3 plus 7 makes 10, so 10 minus 3 makes 7."
+  },
+  "10-4": {
+    "show": "Think of the numbers that make 10: 4 + 6 = 10, so 10 - 4 = 6.",
+    "say": "Think of the numbers that make 10: 4 plus 6 makes 10, so 10 minus 4 makes 6."
+  },
+  "10-5": {
+    "show": "Think of the numbers that make 10: 5 + 5 = 10, so 10 - 5 = 5.",
+    "say": "Think of the numbers that make 10: 5 plus 5 makes 10, so 10 minus 5 makes 5."
+  },
+  "10-6": {
+    "show": "Think of the numbers that make 10: 6 + 4 = 10, so 10 - 6 = 4.",
+    "say": "Think of the numbers that make 10: 6 plus 4 makes 10, so 10 minus 6 makes 4."
+  },
+  "10-7": {
+    "show": "Think of the numbers that make 10: 7 + 3 = 10, so 10 - 7 = 3.",
+    "say": "Think of the numbers that make 10: 7 plus 3 makes 10, so 10 minus 7 makes 3."
+  },
+  "10-8": {
+    "show": "Think of the numbers that make 10: 8 + 2 = 10, so 10 - 8 = 2.",
+    "say": "Think of the numbers that make 10: 8 plus 2 makes 10, so 10 minus 8 makes 2."
+  },
+  "10-9": {
+    "show": "Think of the numbers that make 10: 9 + 1 = 10, so 10 - 9 = 1.",
+    "say": "Think of the numbers that make 10: 9 plus 1 makes 10, so 10 minus 9 makes 1."
+  },
+  "10-10": {
+    "show": "Take away all 10; nothing is left.",
+    "say": "Take away all 10; nothing is left."
+  },
+  "11-1": {
+    "show": "Go back 1 from 11 to 10.",
+    "say": "Go back 1 from 11 to 10."
+  },
+  "11-2": {
+    "show": "Go back 2 from 11: 10, then 9.",
+    "say": "Go back 2 from 11: 10, then 9."
+  },
+  "11-3": {
+    "show": "11 - 1 = 10, then subtract 2 more: 10 - 2 = 8.",
+    "say": "11 minus 1 makes 10, then subtract 2 more: 10 minus 2 makes 8."
+  },
+  "11-4": {
+    "show": "11 - 1 = 10, then subtract 3 more: 10 - 3 = 7.",
+    "say": "11 minus 1 makes 10, then subtract 3 more: 10 minus 3 makes 7."
+  },
+  "11-5": {
+    "show": "11 - 1 = 10, then subtract 4 more: 10 - 4 = 6.",
+    "say": "11 minus 1 makes 10, then subtract 4 more: 10 minus 4 makes 6."
+  },
+  "11-6": {
+    "show": "11 - 1 = 10, then subtract 5 more: 10 - 5 = 5.",
+    "say": "11 minus 1 makes 10, then subtract 5 more: 10 minus 5 makes 5."
+  },
+  "11-7": {
+    "show": "11 - 1 = 10, then subtract 6 more: 10 - 6 = 4.",
+    "say": "11 minus 1 makes 10, then subtract 6 more: 10 minus 6 makes 4."
+  },
+  "11-8": {
+    "show": "11 - 10 = 1, but 8 is 2 less than 10, so add 2 back: 1 + 2 = 3.",
+    "say": "11 minus 10 makes 1, but 8 is 2 less than 10, so add 2 back: 1 plus 2 makes 3."
+  },
+  "11-9": {
+    "show": "9 + 2 = 11, so 2 is left.",
+    "say": "9 plus 2 makes 11, so 2 is left."
+  },
+  "11-10": {
+    "show": "Take away the 10 from 11. The ones left are 1.",
+    "say": "Take away the 10 from 11. The ones left are 1."
+  },
+  "11-11": {
+    "show": "Take away all 11; nothing is left.",
+    "say": "Take away all 11; nothing is left."
+  },
+  "12-1": {
+    "show": "Go back 1 from 12 to 11.",
+    "say": "Go back 1 from 12 to 11."
+  },
+  "12-2": {
+    "show": "Go back 2 from 12: 11, then 10.",
+    "say": "Go back 2 from 12: 11, then 10."
+  },
+  "12-3": {
+    "show": "12 - 2 = 10, then subtract 1 more: 10 - 1 = 9.",
+    "say": "12 minus 2 makes 10, then subtract 1 more: 10 minus 1 makes 9."
+  },
+  "12-4": {
+    "show": "12 - 2 = 10, then subtract 2 more: 10 - 2 = 8.",
+    "say": "12 minus 2 makes 10, then subtract 2 more: 10 minus 2 makes 8."
+  },
+  "12-5": {
+    "show": "12 - 2 = 10, then subtract 3 more: 10 - 3 = 7.",
+    "say": "12 minus 2 makes 10, then subtract 3 more: 10 minus 3 makes 7."
+  },
+  "12-6": {
+    "show": "12 - 2 = 10, then subtract 4 more: 10 - 4 = 6.",
+    "say": "12 minus 2 makes 10, then subtract 4 more: 10 minus 4 makes 6."
+  },
+  "12-7": {
+    "show": "12 - 2 = 10, then subtract 5 more: 10 - 5 = 5.",
+    "say": "12 minus 2 makes 10, then subtract 5 more: 10 minus 5 makes 5."
+  },
+  "12-8": {
+    "show": "12 - 10 = 2, but 8 is 2 less than 10, so add 2 back: 2 + 2 = 4.",
+    "say": "12 minus 10 makes 2, but 8 is 2 less than 10, so add 2 back: 2 plus 2 makes 4."
+  },
+  "12-9": {
+    "show": "12 - 10 = 2, but 9 is 1 less than 10, so add 1 back: 2 + 1 = 3.",
+    "say": "12 minus 10 makes 2, but 9 is 1 less than 10, so add 1 back: 2 plus 1 makes 3."
+  },
+  "12-10": {
+    "show": "Take away the 10 from 12. The ones left are 2.",
+    "say": "Take away the 10 from 12. The ones left are 2."
+  },
+  "12-11": {
+    "show": "11 is 1 less than 12, so 1 is left.",
+    "say": "11 is 1 less than 12, so 1 is left."
+  },
+  "12-12": {
+    "show": "Take away all 12; nothing is left.",
+    "say": "Take away all 12; nothing is left."
+  },
+  "13-1": {
+    "show": "Go back 1 from 13 to 12.",
+    "say": "Go back 1 from 13 to 12."
+  },
+  "13-2": {
+    "show": "Go back 2 from 13: 12, then 11.",
+    "say": "Go back 2 from 13: 12, then 11."
+  },
+  "13-3": {
+    "show": "Keep the 10. Subtract from the ones: 3 - 3 = 0. Then 10 + 0 = 10.",
+    "say": "Keep the 10. Subtract from the ones: 3 minus 3 makes 0. Then 10 plus 0 makes 10."
+  },
+  "13-4": {
+    "show": "13 - 3 = 10, then subtract 1 more: 10 - 1 = 9.",
+    "say": "13 minus 3 makes 10, then subtract 1 more: 10 minus 1 makes 9."
+  },
+  "13-5": {
+    "show": "13 - 3 = 10, then subtract 2 more: 10 - 2 = 8.",
+    "say": "13 minus 3 makes 10, then subtract 2 more: 10 minus 2 makes 8."
+  },
+  "13-6": {
+    "show": "13 - 3 = 10, then subtract 3 more: 10 - 3 = 7.",
+    "say": "13 minus 3 makes 10, then subtract 3 more: 10 minus 3 makes 7."
+  },
+  "13-7": {
+    "show": "13 - 3 = 10, then subtract 4 more: 10 - 4 = 6.",
+    "say": "13 minus 3 makes 10, then subtract 4 more: 10 minus 4 makes 6."
+  },
+  "13-8": {
+    "show": "13 - 10 = 3, but 8 is 2 less than 10, so add 2 back: 3 + 2 = 5.",
+    "say": "13 minus 10 makes 3, but 8 is 2 less than 10, so add 2 back: 3 plus 2 makes 5."
+  },
+  "13-9": {
+    "show": "13 - 10 = 3, but 9 is 1 less than 10, so add 1 back: 3 + 1 = 4.",
+    "say": "13 minus 10 makes 3, but 9 is 1 less than 10, so add 1 back: 3 plus 1 makes 4."
+  },
+  "13-10": {
+    "show": "Take away the 10 from 13. The ones left are 3.",
+    "say": "Take away the 10 from 13. The ones left are 3."
+  },
+  "13-11": {
+    "show": "11 + 2 = 13, so 2 is left.",
+    "say": "11 plus 2 makes 13, so 2 is left."
+  },
+  "13-12": {
+    "show": "12 is 1 less than 13, so 1 is left.",
+    "say": "12 is 1 less than 13, so 1 is left."
+  },
+  "13-13": {
+    "show": "Take away all 13; nothing is left.",
+    "say": "Take away all 13; nothing is left."
+  },
+  "14-1": {
+    "show": "Go back 1 from 14 to 13.",
+    "say": "Go back 1 from 14 to 13."
+  },
+  "14-2": {
+    "show": "Go back 2 from 14: 13, then 12.",
+    "say": "Go back 2 from 14: 13, then 12."
+  },
+  "14-3": {
+    "show": "Keep the 10. Subtract from the ones: 4 - 3 = 1. Then 10 + 1 = 11.",
+    "say": "Keep the 10. Subtract from the ones: 4 minus 3 makes 1. Then 10 plus 1 makes 11."
+  },
+  "14-4": {
+    "show": "Keep the 10. Subtract from the ones: 4 - 4 = 0. Then 10 + 0 = 10.",
+    "say": "Keep the 10. Subtract from the ones: 4 minus 4 makes 0. Then 10 plus 0 makes 10."
+  },
+  "14-5": {
+    "show": "14 - 4 = 10, then subtract 1 more: 10 - 1 = 9.",
+    "say": "14 minus 4 makes 10, then subtract 1 more: 10 minus 1 makes 9."
+  },
+  "14-6": {
+    "show": "14 - 4 = 10, then subtract 2 more: 10 - 2 = 8.",
+    "say": "14 minus 4 makes 10, then subtract 2 more: 10 minus 2 makes 8."
+  },
+  "14-7": {
+    "show": "14 - 4 = 10, then subtract 3 more: 10 - 3 = 7.",
+    "say": "14 minus 4 makes 10, then subtract 3 more: 10 minus 3 makes 7."
+  },
+  "14-8": {
+    "show": "14 - 10 = 4, but 8 is 2 less than 10, so add 2 back: 4 + 2 = 6.",
+    "say": "14 minus 10 makes 4, but 8 is 2 less than 10, so add 2 back: 4 plus 2 makes 6."
+  },
+  "14-9": {
+    "show": "14 - 10 = 4, but 9 is 1 less than 10, so add 1 back: 4 + 1 = 5.",
+    "say": "14 minus 10 makes 4, but 9 is 1 less than 10, so add 1 back: 4 plus 1 makes 5."
+  },
+  "14-10": {
+    "show": "Take away the 10 from 14. The ones left are 4.",
+    "say": "Take away the 10 from 14. The ones left are 4."
+  },
+  "14-11": {
+    "show": "14 - 10 = 4, then take away 1 more: 3.",
+    "say": "14 minus 10 makes 4, then take away 1 more: 3."
+  },
+  "14-12": {
+    "show": "12 + 2 = 14, so 2 is left.",
+    "say": "12 plus 2 makes 14, so 2 is left."
+  },
+  "14-13": {
+    "show": "13 is 1 less than 14, so 1 is left.",
+    "say": "13 is 1 less than 14, so 1 is left."
+  },
+  "14-14": {
+    "show": "Take away all 14; nothing is left.",
+    "say": "Take away all 14; nothing is left."
+  },
+  "15-1": {
+    "show": "Go back 1 from 15 to 14.",
+    "say": "Go back 1 from 15 to 14."
+  },
+  "15-2": {
+    "show": "Go back 2 from 15: 14, then 13.",
+    "say": "Go back 2 from 15: 14, then 13."
+  },
+  "15-3": {
+    "show": "Keep the 10. Subtract from the ones: 5 - 3 = 2. Then 10 + 2 = 12.",
+    "say": "Keep the 10. Subtract from the ones: 5 minus 3 makes 2. Then 10 plus 2 makes 12."
+  },
+  "15-4": {
+    "show": "Keep the 10. Subtract from the ones: 5 - 4 = 1. Then 10 + 1 = 11.",
+    "say": "Keep the 10. Subtract from the ones: 5 minus 4 makes 1. Then 10 plus 1 makes 11."
+  },
+  "15-5": {
+    "show": "Keep the 10. Subtract from the ones: 5 - 5 = 0. Then 10 + 0 = 10.",
+    "say": "Keep the 10. Subtract from the ones: 5 minus 5 makes 0. Then 10 plus 0 makes 10."
+  },
+  "15-6": {
+    "show": "15 - 5 = 10, then subtract 1 more: 10 - 1 = 9.",
+    "say": "15 minus 5 makes 10, then subtract 1 more: 10 minus 1 makes 9."
+  },
+  "15-7": {
+    "show": "15 - 5 = 10, then subtract 2 more: 10 - 2 = 8.",
+    "say": "15 minus 5 makes 10, then subtract 2 more: 10 minus 2 makes 8."
+  },
+  "15-8": {
+    "show": "15 - 10 = 5, but 8 is 2 less than 10, so add 2 back: 5 + 2 = 7.",
+    "say": "15 minus 10 makes 5, but 8 is 2 less than 10, so add 2 back: 5 plus 2 makes 7."
+  },
+  "15-9": {
+    "show": "15 - 10 = 5, but 9 is 1 less than 10, so add 1 back: 5 + 1 = 6.",
+    "say": "15 minus 10 makes 5, but 9 is 1 less than 10, so add 1 back: 5 plus 1 makes 6."
+  },
+  "15-10": {
+    "show": "Take away the 10 from 15. The ones left are 5.",
+    "say": "Take away the 10 from 15. The ones left are 5."
+  },
+  "15-11": {
+    "show": "15 - 10 = 5, then take away 1 more: 4.",
+    "say": "15 minus 10 makes 5, then take away 1 more: 4."
+  },
+  "15-12": {
+    "show": "15 - 10 = 5, then subtract 2 more to get 3.",
+    "say": "15 minus 10 makes 5, then subtract 2 more to get 3."
+  },
+  "15-13": {
+    "show": "13 + 2 = 15, so 2 is left.",
+    "say": "13 plus 2 makes 15, so 2 is left."
+  },
+  "15-14": {
+    "show": "14 is 1 less than 15, so 1 is left.",
+    "say": "14 is 1 less than 15, so 1 is left."
+  },
+  "15-15": {
+    "show": "Take away all 15; nothing is left.",
+    "say": "Take away all 15; nothing is left."
+  },
+  "16-1": {
+    "show": "Go back 1 from 16 to 15.",
+    "say": "Go back 1 from 16 to 15."
+  },
+  "16-2": {
+    "show": "Go back 2 from 16: 15, then 14.",
+    "say": "Go back 2 from 16: 15, then 14."
+  },
+  "16-3": {
+    "show": "Keep the 10. Subtract from the ones: 6 - 3 = 3. Then 10 + 3 = 13.",
+    "say": "Keep the 10. Subtract from the ones: 6 minus 3 makes 3. Then 10 plus 3 makes 13."
+  },
+  "16-4": {
+    "show": "Keep the 10. Subtract from the ones: 6 - 4 = 2. Then 10 + 2 = 12.",
+    "say": "Keep the 10. Subtract from the ones: 6 minus 4 makes 2. Then 10 plus 2 makes 12."
+  },
+  "16-5": {
+    "show": "Keep the 10. Subtract from the ones: 6 - 5 = 1. Then 10 + 1 = 11.",
+    "say": "Keep the 10. Subtract from the ones: 6 minus 5 makes 1. Then 10 plus 1 makes 11."
+  },
+  "16-6": {
+    "show": "Keep the 10. Subtract from the ones: 6 - 6 = 0. Then 10 + 0 = 10.",
+    "say": "Keep the 10. Subtract from the ones: 6 minus 6 makes 0. Then 10 plus 0 makes 10."
+  },
+  "16-7": {
+    "show": "16 - 6 = 10, then subtract 1 more: 10 - 1 = 9.",
+    "say": "16 minus 6 makes 10, then subtract 1 more: 10 minus 1 makes 9."
+  },
+  "16-8": {
+    "show": "16 - 10 = 6, but 8 is 2 less than 10, so add 2 back: 6 + 2 = 8.",
+    "say": "16 minus 10 makes 6, but 8 is 2 less than 10, so add 2 back: 6 plus 2 makes 8."
+  },
+  "16-9": {
+    "show": "16 - 10 = 6, but 9 is 1 less than 10, so add 1 back: 6 + 1 = 7.",
+    "say": "16 minus 10 makes 6, but 9 is 1 less than 10, so add 1 back: 6 plus 1 makes 7."
+  },
+  "16-10": {
+    "show": "Take away the 10 from 16. The ones left are 6.",
+    "say": "Take away the 10 from 16. The ones left are 6."
+  },
+  "16-11": {
+    "show": "16 - 10 = 6, then take away 1 more: 5.",
+    "say": "16 minus 10 makes 6, then take away 1 more: 5."
+  },
+  "16-12": {
+    "show": "16 - 10 = 6, then subtract 2 more to get 4.",
+    "say": "16 minus 10 makes 6, then subtract 2 more to get 4."
+  },
+  "16-13": {
+    "show": "16 - 10 = 6, then subtract 3 more to get 3.",
+    "say": "16 minus 10 makes 6, then subtract 3 more to get 3."
+  },
+  "16-14": {
+    "show": "14 + 2 = 16, so 2 is left.",
+    "say": "14 plus 2 makes 16, so 2 is left."
+  },
+  "16-15": {
+    "show": "15 is 1 less than 16, so 1 is left.",
+    "say": "15 is 1 less than 16, so 1 is left."
+  },
+  "16-16": {
+    "show": "Take away all 16; nothing is left.",
+    "say": "Take away all 16; nothing is left."
+  },
+  "17-1": {
+    "show": "Go back 1 from 17 to 16.",
+    "say": "Go back 1 from 17 to 16."
+  },
+  "17-2": {
+    "show": "Go back 2 from 17: 16, then 15.",
+    "say": "Go back 2 from 17: 16, then 15."
+  },
+  "17-3": {
+    "show": "Keep the 10. Subtract from the ones: 7 - 3 = 4. Then 10 + 4 = 14.",
+    "say": "Keep the 10. Subtract from the ones: 7 minus 3 makes 4. Then 10 plus 4 makes 14."
+  },
+  "17-4": {
+    "show": "Keep the 10. Subtract from the ones: 7 - 4 = 3. Then 10 + 3 = 13.",
+    "say": "Keep the 10. Subtract from the ones: 7 minus 4 makes 3. Then 10 plus 3 makes 13."
+  },
+  "17-5": {
+    "show": "Keep the 10. Subtract from the ones: 7 - 5 = 2. Then 10 + 2 = 12.",
+    "say": "Keep the 10. Subtract from the ones: 7 minus 5 makes 2. Then 10 plus 2 makes 12."
+  },
+  "17-6": {
+    "show": "Keep the 10. Subtract from the ones: 7 - 6 = 1. Then 10 + 1 = 11.",
+    "say": "Keep the 10. Subtract from the ones: 7 minus 6 makes 1. Then 10 plus 1 makes 11."
+  },
+  "17-7": {
+    "show": "Keep the 10. Subtract from the ones: 7 - 7 = 0. Then 10 + 0 = 10.",
+    "say": "Keep the 10. Subtract from the ones: 7 minus 7 makes 0. Then 10 plus 0 makes 10."
+  },
+  "17-8": {
+    "show": "17 - 10 = 7, but 8 is 2 less than 10, so add 2 back: 7 + 2 = 9.",
+    "say": "17 minus 10 makes 7, but 8 is 2 less than 10, so add 2 back: 7 plus 2 makes 9."
+  },
+  "17-9": {
+    "show": "17 - 10 = 7, but 9 is 1 less than 10, so add 1 back: 7 + 1 = 8.",
+    "say": "17 minus 10 makes 7, but 9 is 1 less than 10, so add 1 back: 7 plus 1 makes 8."
+  },
+  "17-10": {
+    "show": "Take away the 10 from 17. The ones left are 7.",
+    "say": "Take away the 10 from 17. The ones left are 7."
+  },
+  "17-11": {
+    "show": "17 - 10 = 7, then take away 1 more: 6.",
+    "say": "17 minus 10 makes 7, then take away 1 more: 6."
+  },
+  "17-12": {
+    "show": "17 - 10 = 7, then subtract 2 more to get 5.",
+    "say": "17 minus 10 makes 7, then subtract 2 more to get 5."
+  },
+  "17-13": {
+    "show": "17 - 10 = 7, then subtract 3 more to get 4.",
+    "say": "17 minus 10 makes 7, then subtract 3 more to get 4."
+  },
+  "17-14": {
+    "show": "17 - 10 = 7, then subtract 4 more to get 3.",
+    "say": "17 minus 10 makes 7, then subtract 4 more to get 3."
+  },
+  "17-15": {
+    "show": "15 + 2 = 17, so 2 is left.",
+    "say": "15 plus 2 makes 17, so 2 is left."
+  },
+  "17-16": {
+    "show": "16 is 1 less than 17, so 1 is left.",
+    "say": "16 is 1 less than 17, so 1 is left."
+  },
+  "17-17": {
+    "show": "Take away all 17; nothing is left.",
+    "say": "Take away all 17; nothing is left."
+  },
+  "18-1": {
+    "show": "Go back 1 from 18 to 17.",
+    "say": "Go back 1 from 18 to 17."
+  },
+  "18-2": {
+    "show": "Go back 2 from 18: 17, then 16.",
+    "say": "Go back 2 from 18: 17, then 16."
+  },
+  "18-3": {
+    "show": "Keep the 10. Subtract from the ones: 8 - 3 = 5. Then 10 + 5 = 15.",
+    "say": "Keep the 10. Subtract from the ones: 8 minus 3 makes 5. Then 10 plus 5 makes 15."
+  },
+  "18-4": {
+    "show": "Keep the 10. Subtract from the ones: 8 - 4 = 4. Then 10 + 4 = 14.",
+    "say": "Keep the 10. Subtract from the ones: 8 minus 4 makes 4. Then 10 plus 4 makes 14."
+  },
+  "18-5": {
+    "show": "Keep the 10. Subtract from the ones: 8 - 5 = 3. Then 10 + 3 = 13.",
+    "say": "Keep the 10. Subtract from the ones: 8 minus 5 makes 3. Then 10 plus 3 makes 13."
+  },
+  "18-6": {
+    "show": "Keep the 10. Subtract from the ones: 8 - 6 = 2. Then 10 + 2 = 12.",
+    "say": "Keep the 10. Subtract from the ones: 8 minus 6 makes 2. Then 10 plus 2 makes 12."
+  },
+  "18-7": {
+    "show": "Keep the 10. Subtract from the ones: 8 - 7 = 1. Then 10 + 1 = 11.",
+    "say": "Keep the 10. Subtract from the ones: 8 minus 7 makes 1. Then 10 plus 1 makes 11."
+  },
+  "18-8": {
+    "show": "18 - 10 = 8, but 8 is 2 less than 10, so add 2 back: 8 + 2 = 10.",
+    "say": "18 minus 10 makes 8, but 8 is 2 less than 10, so add 2 back: 8 plus 2 makes 10."
+  },
+  "18-9": {
+    "show": "18 - 10 = 8, but 9 is 1 less than 10, so add 1 back: 8 + 1 = 9.",
+    "say": "18 minus 10 makes 8, but 9 is 1 less than 10, so add 1 back: 8 plus 1 makes 9."
+  },
+  "18-10": {
+    "show": "Take away the 10 from 18. The ones left are 8.",
+    "say": "Take away the 10 from 18. The ones left are 8."
+  },
+  "18-11": {
+    "show": "18 - 10 = 8, then take away 1 more: 7.",
+    "say": "18 minus 10 makes 8, then take away 1 more: 7."
+  },
+  "18-12": {
+    "show": "18 - 10 = 8, then subtract 2 more to get 6.",
+    "say": "18 minus 10 makes 8, then subtract 2 more to get 6."
+  },
+  "18-13": {
+    "show": "18 - 10 = 8, then subtract 3 more to get 5.",
+    "say": "18 minus 10 makes 8, then subtract 3 more to get 5."
+  },
+  "18-14": {
+    "show": "18 - 10 = 8, then subtract 4 more to get 4.",
+    "say": "18 minus 10 makes 8, then subtract 4 more to get 4."
+  },
+  "18-15": {
+    "show": "18 - 10 = 8, then subtract 5 more to get 3.",
+    "say": "18 minus 10 makes 8, then subtract 5 more to get 3."
+  },
+  "18-16": {
+    "show": "16 + 2 = 18, so 2 is left.",
+    "say": "16 plus 2 makes 18, so 2 is left."
+  },
+  "18-17": {
+    "show": "17 is 1 less than 18, so 1 is left.",
+    "say": "17 is 1 less than 18, so 1 is left."
+  },
+  "18-18": {
+    "show": "Take away all 18; nothing is left.",
+    "say": "Take away all 18; nothing is left."
+  },
+  "19-1": {
+    "show": "Go back 1 from 19 to 18.",
+    "say": "Go back 1 from 19 to 18."
+  },
+  "19-2": {
+    "show": "Go back 2 from 19: 18, then 17.",
+    "say": "Go back 2 from 19: 18, then 17."
+  },
+  "19-3": {
+    "show": "Keep the 10. Subtract from the ones: 9 - 3 = 6. Then 10 + 6 = 16.",
+    "say": "Keep the 10. Subtract from the ones: 9 minus 3 makes 6. Then 10 plus 6 makes 16."
+  },
+  "19-4": {
+    "show": "Keep the 10. Subtract from the ones: 9 - 4 = 5. Then 10 + 5 = 15.",
+    "say": "Keep the 10. Subtract from the ones: 9 minus 4 makes 5. Then 10 plus 5 makes 15."
+  },
+  "19-5": {
+    "show": "Keep the 10. Subtract from the ones: 9 - 5 = 4. Then 10 + 4 = 14.",
+    "say": "Keep the 10. Subtract from the ones: 9 minus 5 makes 4. Then 10 plus 4 makes 14."
+  },
+  "19-6": {
+    "show": "Keep the 10. Subtract from the ones: 9 - 6 = 3. Then 10 + 3 = 13.",
+    "say": "Keep the 10. Subtract from the ones: 9 minus 6 makes 3. Then 10 plus 3 makes 13."
+  },
+  "19-7": {
+    "show": "Keep the 10. Subtract from the ones: 9 - 7 = 2. Then 10 + 2 = 12.",
+    "say": "Keep the 10. Subtract from the ones: 9 minus 7 makes 2. Then 10 plus 2 makes 12."
+  },
+  "19-8": {
+    "show": "19 - 10 = 9, but 8 is 2 less than 10, so add 2 back: 9 + 2 = 11.",
+    "say": "19 minus 10 makes 9, but 8 is 2 less than 10, so add 2 back: 9 plus 2 makes 11."
+  },
+  "19-9": {
+    "show": "19 - 10 = 9, but 9 is 1 less than 10, so add 1 back: 9 + 1 = 10.",
+    "say": "19 minus 10 makes 9, but 9 is 1 less than 10, so add 1 back: 9 plus 1 makes 10."
+  },
+  "19-10": {
+    "show": "Take away the 10 from 19. The ones left are 9.",
+    "say": "Take away the 10 from 19. The ones left are 9."
+  },
+  "19-11": {
+    "show": "19 - 10 = 9, then take away 1 more: 8.",
+    "say": "19 minus 10 makes 9, then take away 1 more: 8."
+  },
+  "19-12": {
+    "show": "19 - 10 = 9, then subtract 2 more to get 7.",
+    "say": "19 minus 10 makes 9, then subtract 2 more to get 7."
+  },
+  "19-13": {
+    "show": "19 - 10 = 9, then subtract 3 more to get 6.",
+    "say": "19 minus 10 makes 9, then subtract 3 more to get 6."
+  },
+  "19-14": {
+    "show": "19 - 10 = 9, then subtract 4 more to get 5.",
+    "say": "19 minus 10 makes 9, then subtract 4 more to get 5."
+  },
+  "19-15": {
+    "show": "19 - 10 = 9, then subtract 5 more to get 4.",
+    "say": "19 minus 10 makes 9, then subtract 5 more to get 4."
+  },
+  "19-16": {
+    "show": "19 - 10 = 9, then subtract 6 more to get 3.",
+    "say": "19 minus 10 makes 9, then subtract 6 more to get 3."
+  },
+  "19-17": {
+    "show": "17 + 2 = 19, so 2 is left.",
+    "say": "17 plus 2 makes 19, so 2 is left."
+  },
+  "19-18": {
+    "show": "18 is 1 less than 19, so 1 is left.",
+    "say": "18 is 1 less than 19, so 1 is left."
+  },
+  "19-19": {
+    "show": "Take away all 19; nothing is left.",
+    "say": "Take away all 19; nothing is left."
+  },
+  "20-1": {
+    "show": "Go back 1 from 20 to 19.",
+    "say": "Go back 1 from 20 to 19."
+  },
+  "20-2": {
+    "show": "Go back 2 from 20: 19, then 18.",
+    "say": "Go back 2 from 20: 19, then 18."
+  },
+  "20-3": {
+    "show": "Keep the 10. Subtract from the ones: 10 - 3 = 7. Then 10 + 7 = 17.",
+    "say": "Keep the 10. Subtract from the ones: 10 minus 3 makes 7. Then 10 plus 7 makes 17."
+  },
+  "20-4": {
+    "show": "Keep the 10. Subtract from the ones: 10 - 4 = 6. Then 10 + 6 = 16.",
+    "say": "Keep the 10. Subtract from the ones: 10 minus 4 makes 6. Then 10 plus 6 makes 16."
+  },
+  "20-5": {
+    "show": "Keep the 10. Subtract from the ones: 10 - 5 = 5. Then 10 + 5 = 15.",
+    "say": "Keep the 10. Subtract from the ones: 10 minus 5 makes 5. Then 10 plus 5 makes 15."
+  },
+  "20-6": {
+    "show": "Keep the 10. Subtract from the ones: 10 - 6 = 4. Then 10 + 4 = 14.",
+    "say": "Keep the 10. Subtract from the ones: 10 minus 6 makes 4. Then 10 plus 4 makes 14."
+  },
+  "20-7": {
+    "show": "Keep the 10. Subtract from the ones: 10 - 7 = 3. Then 10 + 3 = 13.",
+    "say": "Keep the 10. Subtract from the ones: 10 minus 7 makes 3. Then 10 plus 3 makes 13."
+  },
+  "20-8": {
+    "show": "20 - 10 = 10, but 8 is 2 less than 10, so add 2 back: 10 + 2 = 12.",
+    "say": "20 minus 10 makes 10, but 8 is 2 less than 10, so add 2 back: 10 plus 2 makes 12."
+  },
+  "20-9": {
+    "show": "20 - 10 = 10, but 9 is 1 less than 10, so add 1 back: 10 + 1 = 11.",
+    "say": "20 minus 10 makes 10, but 9 is 1 less than 10, so add 1 back: 10 plus 1 makes 11."
+  },
+  "20-10": {
+    "show": "Take away the 10 from 20. The ones left are 10.",
+    "say": "Take away the 10 from 20. The ones left are 10."
+  },
+  "20-11": {
+    "show": "20 - 10 = 10, then take away 1 more: 9.",
+    "say": "20 minus 10 makes 10, then take away 1 more: 9."
+  },
+  "20-12": {
+    "show": "20 - 10 = 10, then subtract 2 more to get 8.",
+    "say": "20 minus 10 makes 10, then subtract 2 more to get 8."
+  },
+  "20-13": {
+    "show": "20 - 10 = 10, then subtract 3 more to get 7.",
+    "say": "20 minus 10 makes 10, then subtract 3 more to get 7."
+  },
+  "20-14": {
+    "show": "20 - 10 = 10, then subtract 4 more to get 6.",
+    "say": "20 minus 10 makes 10, then subtract 4 more to get 6."
+  },
+  "20-15": {
+    "show": "20 - 10 = 10, then subtract 5 more to get 5.",
+    "say": "20 minus 10 makes 10, then subtract 5 more to get 5."
+  },
+  "20-16": {
+    "show": "20 - 10 = 10, then subtract 6 more to get 4.",
+    "say": "20 minus 10 makes 10, then subtract 6 more to get 4."
+  },
+  "20-17": {
+    "show": "20 - 10 = 10, then subtract 7 more to get 3.",
+    "say": "20 minus 10 makes 10, then subtract 7 more to get 3."
+  },
+  "20-18": {
+    "show": "18 + 2 = 20, so 2 is left.",
+    "say": "18 plus 2 makes 20, so 2 is left."
+  },
+  "20-19": {
+    "show": "19 is 1 less than 20, so 1 is left.",
+    "say": "19 is 1 less than 20, so 1 is left."
+  },
+  "20-20": {
+    "show": "Take away all 20; nothing is left.",
+    "say": "Take away all 20; nothing is left."
+  }
+}

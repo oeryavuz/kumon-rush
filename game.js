@@ -15,6 +15,9 @@ const countEl = document.getElementById("count");
 const quitEl = document.getElementById("quit");
 const nowEl = document.getElementById("now");
 const readyEl = document.getElementById("ready");
+const fixEl = document.getElementById("fix");
+const explainEl = document.getElementById("explain");
+const speakBtn = document.getElementById("speak");
 const toTopEl = document.getElementById("toTop");
 
 let rules = {
@@ -35,6 +38,15 @@ let tick = 0;
 let locked = false;
 let aborted = false;
 let skipResolve = null;
+let current = null;
+let nextTimer = 0;
+let lines = {};
+let speakStop = null;
+let currentUtterance = null;
+let shown = "";
+let spoken = "";
+let again = false;
+let waitingRead = false;
 let happyData = null;
 let sadData = null;
 let players = [];
@@ -74,7 +86,7 @@ function question() {
       const n = answer + rand(-6, 6);
       if (n >= 0 && n <= 20 && n !== answer) opts.add(n);
     }
-    return { text: `${L}  ${op}  ${R}`, answer, opts: [...opts].sort(() => Math.random() - 0.5) };
+    return { L, R, op, text: `${L}  ${op}  ${R}`, answer, opts: [...opts].sort(() => Math.random() - 0.5) };
   }
 }
 
@@ -141,8 +153,14 @@ function show(which) {
   setQuit(!onHome);
 }
 
+function setOn(el, on) {
+  el.hidden = !on;
+  el.classList.toggle("hidden", !on);
+}
+
 function paint() {
-  const item = question();
+  current = question();
+  const item = current;
   progressEl.textContent = `${q + 1} / ${TOTAL}`;
   sumEl.textContent = item.text;
   choicesEl.replaceChildren();
@@ -150,7 +168,7 @@ function paint() {
     const b = document.createElement("button");
     b.type = "button";
     b.textContent = n;
-    b.addEventListener("click", () => pick(n === item.answer), { once: true });
+    b.addEventListener("click", () => pick(n, n === item.answer), { once: true });
     choicesEl.append(b);
   });
   started = performance.now();
@@ -198,26 +216,216 @@ function fillCats(ok) {
   catsEl.append(fig);
 }
 
+function asPair(value) {
+  if (!value) return null;
+  if (typeof value === "string") return { show: value, say: value };
+  return { show: value.show || value.say, say: value.say || value.show };
+}
+
+function lookup(L, op, R) {
+  const found = asPair(lines[`${L}${op}${R}`]) || (op === "+" ? asPair(lines[`${R}+${L}`]) : null);
+  if (found) return found;
+  if (op === "+" && (L === 0 || R === 0)) {
+    const n = L + R;
+    const line = `Adding 0 keeps the number: ${n}.`;
+    return { show: line, say: line };
+  }
+  if (op === "-" && R === 0) {
+    const line = `Taking away 0 leaves ${L}.`;
+    return { show: line, say: line };
+  }
+  const answer = op === "+" ? L + R : L - R;
+  return {
+    show: `${L} ${op} ${R} = ${answer}.`,
+    say: `${L} ${op === "+" ? "plus" : "minus"} ${R} is equal to ${answer}.`
+  };
+}
+
+function stopSpeak() {
+  speakStop?.();
+  if (window.speechSynthesis) speechSynthesis.cancel();
+}
+
+function loadVoices() {
+  return new Promise((resolve) => {
+    if (!window.speechSynthesis) {
+      resolve([]);
+      return;
+    }
+    let settled = false;
+    const finish = () => {
+      const list = speechSynthesis.getVoices();
+      if (!list.length) return false;
+      if (settled) return true;
+      settled = true;
+      speechSynthesis.removeEventListener("voiceschanged", onChange);
+      resolve(list);
+      return true;
+    };
+    const onChange = () => finish();
+    if (finish()) return;
+    speechSynthesis.addEventListener("voiceschanged", onChange);
+    speechSynthesis.getVoices();
+    setTimeout(() => {
+      if (settled) return;
+      settled = true;
+      speechSynthesis.removeEventListener("voiceschanged", onChange);
+      resolve(speechSynthesis.getVoices());
+    }, 700);
+  });
+}
+
+function englishVoice(voices) {
+  const list = voices || [];
+  const en = list.filter((v) => /^en([-_]|$)/i.test(v.lang) || /zira|david|aria|jenny|samantha/i.test(v.name));
+  return en.find((v) => /zira/i.test(v.name))
+    || en.find((v) => /en-US/i.test(v.lang))
+    || en[0]
+    || null;
+}
+
+function say(showText, speechText) {
+  const spokenText = speechText || showText;
+  explainEl.replaceChildren();
+  const words = showText.split(/\s+/).filter(Boolean);
+  const speechWords = spokenText.split(/\s+/).filter(Boolean);
+  const ranges = [];
+  let at = 0;
+  speechWords.forEach((word, i) => {
+    const start = spokenText.indexOf(word, at);
+    ranges.push({ i, start });
+    at = start + word.length;
+  });
+  words.forEach((word, i) => {
+    const span = document.createElement("span");
+    span.className = "word";
+    span.textContent = word;
+    explainEl.append(span);
+    if (i < words.length - 1) explainEl.append(" ");
+  });
+  setOn(explainEl, true);
+  const nodes = [...explainEl.querySelectorAll(".word")];
+  const mark = (i) => nodes.forEach((n, j) => n.classList.toggle("on", j === i));
+  const markSpeech = (speechIndex) => {
+    if (!nodes.length) return;
+    const last = Math.max(1, speechWords.length - 1);
+    mark(Math.round((speechIndex / last) * (nodes.length - 1)));
+  };
+
+  return new Promise((resolve) => {
+    let settled = false;
+    let timer = 0;
+    let pulse = 0;
+    const done = () => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      clearInterval(pulse);
+      speakStop = null;
+      resolve();
+    };
+    speakStop = () => {
+      if (window.speechSynthesis) speechSynthesis.cancel();
+      done();
+    };
+    if (!window.speechSynthesis) {
+      done();
+      return;
+    }
+    loadVoices().then((voices) => {
+      if (settled) return;
+      const picked = englishVoice(voices);
+      const voice = new SpeechSynthesisUtterance(spokenText);
+      voice.lang = "en-US";
+      voice.rate = 0.62;
+      if (picked) voice.voice = picked;
+      currentUtterance = voice;
+      let heard = false;
+      voice.onboundary = (event) => {
+        if (event.name && event.name !== "word") return;
+        heard = true;
+        let hit = 0;
+        ranges.forEach((r) => {
+          if (event.charIndex >= r.start) hit = r.i;
+        });
+        markSpeech(hit);
+      };
+      voice.onend = done;
+      voice.onerror = (event) => {
+        if (event.error === "canceled" || event.error === "interrupted") return;
+        done();
+      };
+      const ms = Math.max(2800, speechWords.length * 720);
+      const startedAt = performance.now();
+      pulse = setInterval(() => {
+        if (settled || heard) return;
+        const step = Math.min(speechWords.length - 1, Math.floor(((performance.now() - startedAt) / ms) * speechWords.length));
+        markSpeech(step);
+      }, 80);
+      timer = setTimeout(done, ms + 5000);
+      speechSynthesis.cancel();
+      setTimeout(() => {
+        if (!settled) speechSynthesis.speak(voice);
+      }, 150);
+    });
+  });
+}
+
 function hidePause() {
+  clearTimeout(nextTimer);
+  stopSpeak();
   skipResolve?.();
   stopCats();
+  setOn(fixEl, false);
+  setOn(explainEl, false);
+  setOn(speakBtn, false);
+  shown = "";
+  spoken = "";
+  explainEl.replaceChildren();
   pauseEl.classList.remove("show");
   pauseEl.classList.add("hidden");
   pauseEl.hidden = true;
 }
 
-async function pause(ok) {
+async function pause(ok, picked) {
   const last = q + 1 >= TOTAL;
   fillCats(ok);
-  readyEl.hidden = last;
-  readyEl.classList.toggle("hidden", last);
-  countEl.hidden = last;
-  countEl.classList.toggle("hidden", last);
+  clearTimeout(nextTimer);
+  if (!ok) {
+    setOn(readyEl, false);
+    setOn(countEl, false);
+    fixEl.innerHTML = `${current.L}${current.op}${current.R} = <span class="bad">${picked}</span> ${current.answer}`;
+    setOn(fixEl, true);
+    nowEl.textContent = "NEXT";
+    setOn(nowEl, false);
+  } else {
+    setOn(fixEl, false);
+    setOn(explainEl, false);
+    setOn(speakBtn, false);
+    nowEl.textContent = "NOW!";
+    setOn(readyEl, !last);
+    setOn(countEl, !last);
+    setOn(nowEl, !last);
+  }
   pauseEl.hidden = false;
   pauseEl.classList.remove("hidden");
   requestAnimationFrame(() => {
     requestAnimationFrame(() => pauseEl.classList.add("show"));
   });
+  if (!ok) {
+    const line = lookup(current.L, current.op, current.R);
+    shown = line.show;
+    spoken = line.say;
+    setOn(speakBtn, true);
+    waitingRead = true;
+    do {
+      again = false;
+      await say(shown, spoken);
+      if (aborted) return;
+    } while (again);
+    waitingRead = false;
+    setOn(nowEl, true);
+  }
   await new Promise((resolve) => {
     let done = false;
     const end = () => {
@@ -228,6 +436,7 @@ async function pause(ok) {
     };
     skipResolve = end;
     (async () => {
+      if (!ok) return;
       if (last) {
         await wait(2000);
         if (!aborted && !done) end();
@@ -245,12 +454,12 @@ async function pause(ok) {
   hidePause();
 }
 
-async function pick(ok) {
+async function pick(picked, ok) {
   if (locked || aborted) return;
   locked = true;
   const seconds = (performance.now() - started) / 1000;
   total += points(ok, seconds);
-  await pause(ok);
+  await pause(ok, picked);
   if (aborted) return;
   q += 1;
   if (q >= TOTAL) finish();
@@ -279,6 +488,7 @@ function start() {
   total = 0;
   aborted = false;
   show("play");
+  loadVoices();
   paint();
   clearInterval(tick);
   tick = setInterval(() => {
@@ -289,6 +499,15 @@ function start() {
 document.getElementById("start").addEventListener("click", start);
 quitEl.addEventListener("click", abort);
 nowEl.addEventListener("click", () => skipResolve?.());
+speakBtn.addEventListener("click", () => {
+  if (!spoken) return;
+  if (waitingRead) {
+    again = true;
+    stopSpeak();
+    return;
+  }
+  say(shown, spoken);
+});
 toTopEl.addEventListener("click", () => {
   scoresEl.scrollTo({ top: 0, behavior: "smooth" });
 });
@@ -302,6 +521,10 @@ scoresEl.addEventListener("scroll", syncTopBtn, { passive: true });
   try {
     const res = await fetch("img/sad.json");
     if (res.ok) sadData = await res.json();
+  } catch {}
+  try {
+    const res = await fetch("data/explanations.json");
+    if (res.ok) lines = await res.json();
   } catch {}
   try {
     const res = await fetch("data/scoring.json");
